@@ -14,3 +14,7 @@
     ~/.alias:
       relink: true
       path: aliases
+    ~/.claude/statusline-command.sh:
+      create: true
+      relink: true
+      path: claude/statusline-command.sh
