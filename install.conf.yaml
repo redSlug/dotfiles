@@ -18,3 +18,11 @@
       create: true
       relink: true
       path: claude/statusline-command.sh
+    ~/.claude/CLAUDE.md:
+      create: true
+      relink: true
+      path: claude/CLAUDE.md
+    ~/.claude/settings.json:
+      create: true
+      relink: true
+      path: claude/settings.json
